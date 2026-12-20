@@ -1,0 +1,37 @@
+{
+    "system_information": {
+        "timestamp": "2026-12-20T11:31:00.678914",
+        "os": "Linux",
+        "distribution": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+        "kernel": "7.0.0-44-generic",
+        "architecture": "x86_64",
+        "cpu_count": 8
+    },
+    "memory": {
+        "total_mb": 15732.47,
+        "available_mb": 8733.61,
+        "used_mb": 6998.86
+    },
+    "disk": {
+        "total_gb": 335.41,
+        "used_gb": 273.57,
+        "free_gb": 44.73,
+        "free_percent": 13.34
+    },
+    "test_results": [
+        {
+            "test_id": "SYS-001",
+            "test_name": "Available memory validation",
+            "status": "PASS",
+            "actual": 8733.61,
+            "expected": ">= 1024 MB"
+        },
+        {
+            "test_id": "SYS-002",
+            "test_name": "Disk space validation",
+            "status": "PASS",
+            "actual": 13.34,
+            "expected": ">= 10%"
+        }
+    ]
+}

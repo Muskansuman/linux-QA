@@ -1,0 +1,5 @@
+INFO Application started
+INFO System initialization complete
+WARNING High memory usage detected
+ERROR Database connection failed
+INFO Application shutdown
